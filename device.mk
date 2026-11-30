@@ -78,6 +78,8 @@ PRODUCT_PACKAGES += \
 PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)
 
 # VINTF
+DEVICE_MANIFEST_FILE += \
+    $(LOCAL_PATH)/vintf/manifest.xml
 ODM_MANIFEST_SKUS +=  dn dnp n np
 ODM_MANIFEST_DN_FILES := \
     $(LOCAL_PATH)/vintf/manifest_dn.xml
