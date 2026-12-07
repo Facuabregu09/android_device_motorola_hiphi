@@ -1,0 +1,2 @@
+on boot
+    insmod /lib/modules/goodix_brl_mmi.ko

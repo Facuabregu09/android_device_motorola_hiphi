@@ -97,3 +97,5 @@ ODM_MANIFEST_NP_FILES := \
 
 # Inherit from vendor blobs
 $(call inherit-product, vendor/motorola/hiphi/hiphi-vendor.mk)
+
+PRODUCT_PACKAGES += init.recovery.hiphi.rc
