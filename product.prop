@@ -1,0 +1,8 @@
+# Moto
+ro.vendor.product.display=motorola edge 30 pro
+
+# Radio
+ro.vendor.radio.imei.sv=58
+
+# SKU specific properties
+import /product/etc/hardware.sku.${ro.boot.hardware.sku}.prop
